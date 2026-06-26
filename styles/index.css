@@ -1,0 +1,25 @@
+.blue-color {
+    color: #071158;
+}
+.bg-blue-color {
+    background-color: #071158;
+    border: none;
+}
+.text-para-color {
+    color: #7f7f7f;
+}
+.icon {
+    font-size: 3.5rem;
+}
+.full-circle {
+    background-color: #fdd8a1;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.social-media-icon {
+    background-color: #071159;
+    color: white;
+    font-size: 18px;
+    width: 32px;
+}
